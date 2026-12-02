@@ -18,8 +18,6 @@ Implementación de 7 modelos basados en agentes en **NetLogo 7.0.4**. Los experi
 | 6 | La tragedia de los comunes (ODD) | [Ejercicio6](Ejercicio6) | `tragedia_comunes.nlogo` |
 | 7 | Comportamiento colectivo y flocking (Boids) | [Ejercicio7](Ejercicio7) | `boids_flocking.nlogo`, `boids_transicion_alineacion.csv`, `analisis_boids.py` |
 
-Las respuestas a las preguntas de cada ejercicio están comentadas al final de su script `.py`. En los ejercicios 3, 5 y 6 están en el informe.
-
 ---
 
 ## Resumen de resultados
